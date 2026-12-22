@@ -1,0 +1,11 @@
+.dw-drop { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 36px 16px; background: #fff; border: 2px dashed var(--primary); border-radius: 20px; color: var(--primary); text-align: center; cursor: pointer; }
+.dw-drop span { color: var(--muted); font-size: .9rem; }
+.dw-drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.dw-drop:focus-within { outline: 3px solid var(--soft); }
+.dw-link { display: inline-block; margin-top: 12px; color: var(--primary); font-weight: 600; }
+.dw-error { color: #c62828; margin-top: 12px; }
+.dw-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 18px; }
+.dw-stats div { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 14px; text-align: center; color: var(--muted); }
+.dw-stats b { display: block; font-size: 1.6rem; color: var(--navy); }
+.dw-save { margin-top: 16px; padding: 12px 26px; border: 0; border-radius: 999px; background: var(--grad); color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.dw-save:disabled { opacity: .55; cursor: default; }

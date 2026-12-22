@@ -1,0 +1,70 @@
+﻿/* ===== SOFT, EYE-FRIENDLY THEME + SMALLER TYPE (this file is loaded last) ===== */
+:root {
+  --primary: #6a5ae0;
+  --primary-2: #5b86ea;
+  --violet: #8f7cf5;
+  --navy: #2e3561;
+  --grad: linear-gradient(135deg, #8f7cf5 0%, #7062ea 55%, #5b86ea 100%);
+  --deep: linear-gradient(150deg, #4f52bd, #6a6ee0);
+  --soft: #f3f1ff;
+  --bg-soft: #f8f8fe;
+  --text: #3a4166;
+  --muted: #6b7399;
+  --line: #ebe9f8;
+  --shadow: 0 8px 26px rgba(90, 80, 170, 0.07);
+  --shadow-lg: 0 18px 44px rgba(90, 80, 170, 0.13);
+}
+
+/* ---- Smaller, calmer type ---- */
+html { font-size: 15px; }
+body { line-height: 1.65; background: #fcfcff; }
+h1 { font-size: clamp(2rem, 4.1vw, 3.05rem); line-height: 1.1; }
+h2 { font-size: clamp(1.55rem, 2.8vw, 2.2rem); }
+h3 { font-size: clamp(1rem, 1.4vw, 1.1rem); }
+.section { padding: clamp(52px, 7vw, 88px) 0; }
+.section-soft { background: #f7f7fd; }
+.btn { font-size: 0.9rem; padding: 11px 22px; }
+.btn-lg { padding: 13px 26px; font-size: 0.95rem; }
+.nav a { font-size: clamp(0.84rem, 0.9vw, 0.92rem); }
+
+/* ---- Softer buttons, backgrounds, shapes ---- */
+.btn-primary { box-shadow: 0 8px 20px rgba(112, 98, 234, 0.28); }
+.btn-primary:hover { box-shadow: 0 12px 26px rgba(112, 98, 234, 0.36); }
+.hero, .page-hero { background: linear-gradient(180deg, #f8f7ff, #fff); }
+.blob.b1 { background: #c9bdfd; opacity: 0.5; }
+.blob.b2 { background: #bcd4fb; opacity: 0.55; }
+.dots { background-image: radial-gradient(rgba(106, 90, 224, 0.14) 1.4px, transparent 1.4px); }
+.skyline { background: linear-gradient(160deg, #6f6bdd, #8f7cf5 55%, #b4a4fb); }
+.navbar .nav-inner { box-shadow: 0 8px 30px rgba(90, 80, 170, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.9); }
+
+/* ---- Dark cards become soft mid-tone indigo (no near-black) ---- */
+.tile.dark, .plan.popular, .wallet, .phone-top, .promise, .dphone, .wa-banner { background: var(--deep); }
+.tile.dark p, .plan.popular, .plan.popular .price small, .plan.popular .for, .plan.popular .recharge, .plan.popular .mins,
+.wallet small, .wallet .eq, .secure, .phone-top small, .promise, .promise li span, .wa-banner p, .dphone small { color: #e6e8ff; }
+.stat span { color: #f1efff; }
+.cta-band p { color: #f4f2ff; }
+
+/* ---- Light footer ---- */
+.footer { background: linear-gradient(180deg, #f6f5ff, #ecebfb); color: var(--muted); border-top: 1px solid var(--line); }
+.footer::before { opacity: 0.18; }
+.footer p { color: var(--muted); }
+.footer h4 { color: var(--navy); }
+.footer li a:hover { color: var(--primary); }
+.footer-contact svg { color: var(--primary); }
+.socials a { background: #fff; color: var(--primary); border: 1px solid var(--line); box-shadow: var(--shadow); }
+.socials a:hover { background: var(--grad); color: #fff; border-color: transparent; }
+.footer-bottom { border-top-color: var(--line); }
+
+/* ---- Audio "Listen" button (Home hero) ---- */
+.listen-btn { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; padding: 8px 16px; border-radius: 999px; border: 1px solid #ddd8fb; background: var(--soft); color: var(--primary); font-weight: 700; font-size: 0.82rem; transition: all 0.2s; }
+.listen-btn:hover { background: #ebe7ff; }
+.listen-btn.on { background: var(--primary); color: #fff; border-color: transparent; }
+
+/* ---- Login page ---- */
+.login-page { text-align: center; padding-bottom: clamp(64px, 8vw, 110px); }
+.login-card { max-width: 440px; margin: 30px auto 0; text-align: left; padding: clamp(24px, 4vw, 36px); }
+.login-card:hover { transform: none; }
+.login-label { display: block; font-weight: 700; font-size: 0.88rem; color: var(--navy); margin-bottom: 8px; }
+.login-note { display: flex; align-items: center; justify-content: center; gap: 7px; margin-top: 18px; font-size: 0.8rem; color: var(--muted); }
+.login-note svg { color: var(--green); }
+.otp { text-align: center; letter-spacing: 0.6em; font-size: 1.3rem !important; font-weight: 700; }

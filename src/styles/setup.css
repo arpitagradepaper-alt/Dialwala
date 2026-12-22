@@ -1,0 +1,16 @@
+main > div.dw-setup { min-height: 100vh; padding: 28px 16px 48px; background: var(--bg-soft); display: flex; flex-direction: column; align-items: center; gap: 24px; }
+.dw-steps { display: flex; gap: 8px; width: 100%; max-width: 600px; list-style: none; padding: 0; }
+.dw-steps li { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 8px; padding-top: 12px; border-top: 4px solid var(--line); color: var(--muted); font-size: .85rem; font-weight: 600; text-align: center; }
+.dw-steps li.on { border-color: var(--primary); color: var(--navy); }
+.dw-steps i { display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--soft); color: var(--primary); font-style: normal; }
+.dw-card { width: 100%; max-width: 600px; background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: clamp(20px, 4vw, 34px); box-shadow: var(--shadow); }
+.dw-card h1 { font-size: 1.5rem; margin-bottom: 18px; }
+.dw-card label { display: block; margin-bottom: 16px; font-weight: 600; color: var(--navy); }
+.dw-card input, .dw-card select, .dw-card textarea { display: block; width: 100%; margin-top: 6px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; font: inherit; font-weight: 400; background: #fff; }
+.dw-picks { display: grid; gap: 10px; margin-top: 14px; }
+.dw-picks button { padding: 14px; border: 2px solid var(--line); border-radius: 12px; background: #fff; font: inherit; font-weight: 700; color: var(--navy); cursor: pointer; }
+.dw-picks button.on { border-color: var(--primary); background: var(--soft); }
+.dw-actions { display: flex; justify-content: space-between; margin-top: 24px; }
+.dw-actions button { padding: 12px 26px; border-radius: 999px; border: 1px solid var(--line); background: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+.dw-actions .dw-next { border: 0; background: var(--grad); color: #fff; }
+.dw-actions .dw-next:disabled { opacity: .45; cursor: not-allowed; }

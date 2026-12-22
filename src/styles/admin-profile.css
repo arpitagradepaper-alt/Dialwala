@@ -1,0 +1,27 @@
+﻿.ap-head { display: flex; justify-content: flex-end; align-items: center; gap: 12px; margin-bottom: 14px; color: inherit; text-align: right; }
+.ap-head small { display: block; opacity: 0.7; }
+.ap-avatar { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; display: inline-grid; place-items: center; background: #6b5fe0; color: #fff; font-weight: 700; font-size: 20px; }
+.ap-photo { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.ap-photo .ap-avatar { width: 96px; height: 96px; font-size: 38px; }
+.ap-form { display: grid; gap: 12px; }
+.ap-form label { display: grid; gap: 6px; font-weight: 600; }
+.ap-form input:not([type="checkbox"]) { width: 100%; padding: 11px; border: 1px solid var(--line); border-radius: 10px; font: inherit; }
+.ap-form .ap-check { display: flex; align-items: center; font-weight: 400; }
+.ap-btn { justify-self: start; padding: 11px 20px; border: 0; border-radius: 99px; background: #6b5fe0; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+.ap-msg { font-weight: 600; color: #4b43a8; }
+@media (max-width: 900px) { .dw-side nav { overflow-x: auto; } .dw-side nav a { flex-shrink: 0; min-width: 60px; } }
+
+/* dashboard look */
+.dw:has(.ap-head) { background: linear-gradient(160deg, #f7f5ff, #eef3ff); }
+.ap-head { justify-content: space-between; text-align: left; padding: 20px 24px; margin-bottom: 22px; border-radius: 22px; color: #fff; background: linear-gradient(120deg, #6b5fe0, #9b82f5 60%, #5b86e5); box-shadow: 0 14px 30px rgba(107, 95, 224, 0.3); }
+.ap-head b { font-size: 22px; }
+.ap-head b::before { content: "Welcome, "; font-weight: 400; }
+.ap-head .ap-avatar { width: 58px; height: 58px; border: 3px solid rgba(255, 255, 255, 0.7); }
+.dw:has(.ap-head) .dw-box { border: 1px solid #ece9fb; border-left: 5px solid #7b6be6; box-shadow: 0 8px 24px rgba(76, 60, 170, 0.08); transition: transform 0.2s, box-shadow 0.2s; }
+.dw:has(.ap-head) .dw-box:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(76, 60, 170, 0.14); }
+.dw:has(.ap-head) .dw-amounts button:hover { background: #6b5fe0; color: #fff; }
+.ap-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin: 16px 0; }
+.ap-stats div { padding: 20px; border-radius: 20px; color: #fff; background: linear-gradient(135deg, #7b6be6, #a58cf7); }
+.ap-stats div:nth-child(2) { background: linear-gradient(135deg, #1fae8a, #4fd1a5); }
+.ap-stats div:nth-child(3) { background: linear-gradient(135deg, #f08a4b, #f6b65c); }
+.ap-stats b { display: block; font-size: 28px; }

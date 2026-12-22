@@ -1,0 +1,19 @@
+main { overflow-x: clip; }
+.contact-grid > * { min-width: 0; }
+@media (max-width: 800px) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr); }
+  .faq-layout, .info-strip { grid-template-columns: minmax(0, 1fr); }
+  .faq-layout > * { min-width: 0; }
+  .contact-card .btn-wa small { display: none; }
+}
+@media (max-width: 760px) {
+  main > div.dw { grid-template-columns: minmax(0, 1fr); }
+  .dw-side { padding: 14px 12px; }
+  .dw-side nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(62px, 1fr)); overflow: visible; }
+  .dw-side nav a { flex-direction: column; justify-content: center; gap: 4px; padding: 9px 2px; font-size: .72rem; text-align: center; }
+  .dw-side button { align-self: flex-end; padding: 6px 10px; }
+  .dw-main { padding: 14px 14px 32px; }
+  .dw-balance b { font-size: 2rem; }
+  .dw-amounts { display: grid; grid-template-columns: minmax(0, 1fr); }
+  .dw-row { flex-wrap: wrap; }
+}

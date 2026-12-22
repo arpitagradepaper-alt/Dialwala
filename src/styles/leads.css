@@ -1,0 +1,11 @@
+.dw-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.dw-filters button { display: inline-flex; align-items: center; gap: 6px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--navy); font: inherit; font-weight: 700; cursor: pointer; }
+.dw-filters button.on { background: var(--primary); border-color: var(--primary); color: #fff; }
+.dw-filters .dw-csv { margin-left: auto; color: var(--primary); }
+.dw-tag { align-self: center; padding: 4px 12px; border-radius: 999px; font-size: .8rem; font-weight: 700; }
+.dw-tag.hot { background: #fee2e2; color: #b91c1c; }
+.dw-tag.warm { background: #fef3c7; color: #92400e; }
+.dw-tag.cold { background: #dbeafe; color: #1d4ed8; }
+.dw-more { margin-top: 12px; padding: 0; border: 0; background: none; color: var(--primary); font: inherit; font-weight: 700; cursor: pointer; }
+.dw-detail { margin-top: 12px; padding: 14px; background: var(--bg-soft); border-radius: 12px; }
+.dw-detail b { display: block; margin-top: 8px; color: var(--navy); }

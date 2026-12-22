@@ -1,0 +1,22 @@
+main > div.dw { display: grid; grid-template-columns: 230px 1fr; min-height: 100vh; padding-top: 0; background: var(--bg-soft); }
+.dw-side { display: flex; flex-direction: column; gap: 24px; padding: 22px 16px; background: #fff; border-right: 1px solid var(--line); }
+.dw-side nav { display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.dw-side nav a, .dw-side button { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border: 0; border-radius: 12px; background: none; font: inherit; font-weight: 600; color: var(--muted); cursor: pointer; }
+.dw-side nav a.active { background: var(--grad); color: #fff; }
+.dw-main { padding: 26px clamp(16px, 4vw, 44px); min-width: 0; }
+.dw-main h1 { font-size: 1.8rem; margin-bottom: 18px; }
+.dw-who { text-align: right; color: var(--muted); font-weight: 600; }
+.dw-balance { background: var(--grad); color: #fff; border-radius: 20px; padding: 26px; box-shadow: var(--shadow); }
+.dw-balance small { display: block; opacity: .85; }
+.dw-balance b { font-size: 2.4rem; }
+.dw-box { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 22px; margin-top: 18px; }
+.dw-box p { color: var(--muted); margin-top: 8px; }
+.dw-amounts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.dw-amounts button { padding: 11px 22px; border: 1px solid var(--primary); border-radius: 999px; background: #fff; color: var(--primary); font: inherit; font-weight: 700; cursor: pointer; }
+.dw-amounts button:hover { background: var(--primary); color: #fff; }
+.dw-row { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+@media (max-width: 760px) {
+  main > div.dw { grid-template-columns: 1fr; align-content: start; }
+  .dw-side { gap: 12px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .dw-side nav { flex-direction: row; overflow-x: auto; }
+}

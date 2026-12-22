@@ -1,0 +1,16 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480" preserveAspectRatio="xMidYMax slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f6bdd"/><stop offset="1" stop-color="#d9ccfb"/></linearGradient>
+<pattern id="w" width="26" height="30" patternUnits="userSpaceOnUse"><rect x="6" y="7" width="14" height="17" rx="2" fill="#ffe9a8"/><path d="M13 7v17" stroke="#c9a85a"/></pattern>
+</defs>
+<rect width="600" height="480" fill="url(#sky)"/>
+<circle cx="470" cy="100" r="38" fill="#fff3cf"/>
+<g fill="#fff" opacity=".35"><ellipse cx="110" cy="130" rx="55" ry="15"/><ellipse cx="145" cy="118" rx="35" ry="18"/><ellipse cx="380" cy="165" rx="50" ry="12"/></g>
+<path d="M0 330h50v-70h60v40h50v-90h55v120h180v-110h50v60h50v-40h55v50h50v190H0z" fill="#9d8ee8" opacity=".6"/>
+<g fill="#4b43a8"><rect x="80" y="220" width="116" height="220" rx="4"/><rect x="229" y="120" width="130" height="320" rx="4"/><rect x="418" y="250" width="116" height="190" rx="4"/></g>
+<g fill="url(#w)"><rect x="86" y="232" width="104" height="180"/><rect x="242" y="142" width="104" height="270"/><rect x="424" y="262" width="104" height="150"/></g>
+<g fill="#372f86"><rect x="74" y="212" width="128" height="10"/><rect x="221" y="110" width="146" height="12"/><rect x="275" y="88" width="38" height="22"/><rect x="412" y="242" width="128" height="10"/><rect x="275" y="404" width="38" height="36"/></g>
+<rect y="434" width="600" height="46" fill="#5aa98a"/>
+<g fill="#7b5b4a"><rect x="42" y="400" width="6" height="36"/><rect x="216" y="406" width="6" height="30"/><rect x="390" y="402" width="6" height="34"/><rect x="556" y="404" width="6" height="32"/></g>
+<g fill="#3f8f6f"><circle cx="45" cy="392" r="22"/><circle cx="219" cy="399" r="18"/><circle cx="393" cy="394" r="21"/><circle cx="559" cy="397" r="19"/></g>
+</svg>

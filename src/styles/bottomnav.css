@@ -1,0 +1,11 @@
+@media (min-width: 761px) {
+  .dw-side { position: sticky; top: 0; height: 100vh; }
+}
+@media (max-width: 760px) {
+  main > div.dw { align-content: start; }
+  .dw-side { position: sticky; top: 0; z-index: 20; flex-direction: row; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+  .dw-side nav { position: fixed; left: 0; right: 0; bottom: 0; display: flex; flex-direction: row; gap: 2px; padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px)); background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -6px 18px rgba(60, 40, 160, .08); }
+  .dw-side nav a { flex: 1; min-width: 0; }
+  .dw-side button { align-self: center; }
+  .dw-main { padding-bottom: 100px; }
+}
