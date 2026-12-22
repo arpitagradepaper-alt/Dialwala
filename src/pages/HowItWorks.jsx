@@ -1,4 +1,4 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import {
   Smartphone, FileUp, Wallet, Sparkles, Copy, Check, FileSpreadsheet, Flame, Sun, Snowflake,
@@ -93,11 +93,11 @@ const steps = [
 
 /* ---------- live call demo ---------- */
 const demos = {
-  Hinglish: [
-    ["ai", "Namaste Rahul ji, main Priya, Dialwala se bol rahi hoon. Kya aap 2BHK flat ke liye interested hain?"],
-    ["user", "Ji haan, budget 90 lakh tak hai."],
-    ["ai", "Perfect! Sunday 11 baje site visit kar sakte hain. Main confirm kar dun?"],
-    ["user", "Haan, 11 baje confirm kar do."],
+  Bengali: [
+    ["ai", "\u09a8\u09ae\u09b8\u09cd\u0995\u09be\u09b0 \u09b0\u09be\u09b9\u09c1\u09b2 \u09ac\u09be\u09ac\u09c1, \u0986\u09ae\u09bf \u09aa\u09cd\u09b0\u09bf\u09af\u09bc\u09be \u09ac\u09b2\u099b\u09bf\u0964 \u0986\u09aa\u09a8\u09bf \u0995\u09bf \u09ab\u09cd\u09b2\u09cd\u09af\u09be\u099f \u0996\u09c1\u0981\u099c\u099b\u09c7\u09a8?"],
+    ["user", "\u09b9\u09cd\u09af\u09be\u0981, \u09ac\u09be\u099c\u09c7\u099f 90 \u09b2\u09be\u0996\u0964"],
+    ["ai", "\u09b0\u09ac\u09bf\u09ac\u09be\u09b0 11\u099f\u09be\u09af\u09bc \u09b8\u09be\u0987\u099f \u09a6\u09c7\u0996\u09a4\u09c7 \u0986\u09b8\u09ac\u09c7\u09a8?"],
+    ["user", "\u09b9\u09cd\u09af\u09be\u0981, \u0995\u09a8\u09ab\u09be\u09b0\u09cd\u09ae \u0995\u09b0\u09c1\u09a8\u0964"],
     ["ok", "Call ended - Lead qualified: Hot"],
   ],
   Hindi: [
@@ -117,7 +117,7 @@ const demos = {
 };
 
 function LiveDemo() {
-  const [lang, setLang] = useState("Hinglish");
+  const [lang, setLang] = useState("Bengali");
   return (
     <section className="section section-soft">
       <div className="container script-layout">
@@ -129,7 +129,7 @@ function LiveDemo() {
             {Object.keys(demos).map((l) => <button key={l} className={"pill" + (lang === l ? " active" : "")} onClick={() => setLang(l)}>{l}</button>)}
           </div>
           <div className="demo-feats">
-            <div><span className="ico"><Languages size={20} /></span><span><strong>Hindi + English</strong><small>Fluent code-switching</small></span></div>
+            <div><span className="ico"><Languages size={20} /></span><span><strong>Bengali, Hindi, English</strong><small>Speaks your language</small></span></div>
             <div><span className="ico"><Mic size={20} /></span><span><strong>Understands intent</strong><small>Detects interest, objections and questions</small></span></div>
             <div><span className="ico"><Bot size={20} /></span><span><strong>Human-like voice</strong><small>Natural pauses, tone and pitch</small></span></div>
           </div>
