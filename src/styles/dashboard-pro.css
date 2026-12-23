@@ -1,0 +1,13 @@
+
+
+.dw .dw-amounts button { padding: 8px 16px !important; min-height: 0; font-size: .9rem; border-radius: 8px; }
+.dw .dw-row:has(> a[download]) { display: grid; grid-template-columns: 1fr 84px auto; align-items: center; gap: 12px; }
+.dw .dw-row:has(> a[download]) b { text-align: right; white-space: nowrap; }
+@media (max-width: 600px) {
+  .dw .dw-box { padding: 16px; }
+  .dw .dw-row:has(> a[download]) { grid-template-columns: 1fr 76px auto; gap: 8px; font-size: .82rem; }
+  .dw .dw-amounts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .dw .dw-amounts button { padding: 8px 12px !important; font-size: .85rem; }
+}
+
+.dw .dw-box .dw-amounts:has(+ .dw-row) { display: flex; justify-content: flex-end; margin: 0 0 4px; }

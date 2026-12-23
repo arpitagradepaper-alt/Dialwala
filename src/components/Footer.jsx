@@ -40,7 +40,7 @@ export default function Footer() {
             <ul>
               <li><Link to="/about">About Us</Link></li>
               <li><Link to="/faq">FAQ</Link></li><li><Link to="/contact">Contact</Link></li>
-              <li><a href="#blog">Blog</a></li>
+              <li><Link to="/blog">Blog</Link></li>
             </ul>
           </div>
           <div>

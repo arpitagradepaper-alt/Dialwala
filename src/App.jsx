@@ -1,4 +1,4 @@
-﻿import { useEffect } from "react";
+import { useEffect } from "react";
 import Admin from "./pages/Admin.jsx";
 import AdminLogin from "./pages/AdminLogin.jsx";
 import LogoIntro from "./components/LogoIntro.jsx";
@@ -16,7 +16,7 @@ import Pricing from "./pages/Pricing.jsx";
 import SampleCalls from "./pages/SampleCalls.jsx";
 import FAQ from "./pages/FAQ.jsx";
 import Login from "./pages/Login.jsx"; import Dashboard from "./pages/Dashboard.jsx";
-import Contact from "./pages/Contact.jsx";
+import Contact from "./pages/Contact.jsx"; import Blog from "./pages/Blog.jsx";
 import Legal from "./pages/Legal.jsx";
 import IndustryPage from "./pages/IndustryPage.jsx";
 import { stop as stopAudio } from "./lib/audio.js";
@@ -46,7 +46,7 @@ export default function App() { const isApp = /^\/(app|admin)/.test(useLocation(
           <Route path="/sample-calls" element={<SampleCalls />} />
           <Route path="/faq" element={<FAQ />} />
           <Route path="/login" element={<Login />} />
-          <Route path="/contact" element={<Contact />} />
+          <Route path="/contact" element={<Contact />} /><Route path="/blog" element={<Blog />} /><Route path="/blog/:slug" element={<Blog />} />
           <Route path="/industries/:slug" element={<IndustryPage />} />
           {["privacy", "terms", "refund", "compliance"].map((t) => (
             <Route key={t} path={`/${t}`} element={<Legal type={t} />} />

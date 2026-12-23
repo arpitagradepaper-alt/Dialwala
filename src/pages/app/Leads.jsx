@@ -25,14 +25,14 @@ const download = (rows) => {
 
 export default function Leads() {
   const [tag, setTag] = useState("All");
-  const [open, setOpen] = useState(null);
-  const shown = leads.filter((l) => tag === "All" || l.tag === tag);
+  const [open, setOpen] = useState(null); const [q, setQ] = useState("");
+  const shown = leads.filter((l) => (tag === "All" || l.tag === tag) && (l.name + l.phone).toLowerCase().includes(q.trim().toLowerCase()));
 
   return (
     <>
       <h1>Leads</h1>
       <p className="dw-note">Sample data. Real leads will appear after calling is connected.</p>
-      <div className="dw-filters">
+      <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search name or number" aria-label="Search leads" style={{ marginTop: 16, padding: 12, width: "100%", maxWidth: 360, border: "1px solid var(--line)", borderRadius: 12 }} /><div className="dw-filters">
         {tags.map((t) => <button key={t} className={tag === t ? "on" : ""} onClick={() => setTag(t)}>{t}</button>)}
         <button className="dw-csv" onClick={() => download(shown)}><Download size={16} /> Download CSV</button>
       </div>
@@ -42,7 +42,7 @@ export default function Leads() {
             <div><h3>{l.name}</h3><p>+91 {l.phone}, {l.result}</p></div>
             <span className={"dw-tag " + l.tag.toLowerCase()}>{l.tag}</span>
           </div>
-          <p>{l.summary}</p>
+          <p>{l.summary}</p><p style={{ display: "flex", gap: 16, fontWeight: 700 }}><a href={"tel:+91" + l.phone}>Call</a><a href={"https://wa.me/91" + l.phone} target="_blank" rel="noreferrer">WhatsApp</a></p>
           <button className="dw-more" aria-expanded={open === l.id} onClick={() => setOpen(open === l.id ? null : l.id)}>
             {open === l.id ? "Hide details" : "View details"}
           </button>

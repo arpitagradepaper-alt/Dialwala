@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import "../../styles/campaigns.css";
+import "../../styles/campaigns.css"; import { RATE } from "../../lib/rate.js";
 
 const read = (key) => JSON.parse(localStorage.getItem(key)) || [];
 
@@ -19,11 +19,21 @@ export default function Campaigns() {
     setName("");
     setWhen("");
   };
-  const change = (id, status) => setList(list.map((c) => (c.id === id ? { ...c, status } : c)));
+  const balance = read("dw_wallet").reduce((sum, h) => sum + h.amt, 0);
+  const change = (id, status) => {
+    if (status === "Running") {
+      if (balance <= 0) return;
+      const item = list.find((c) => c.id === id);
+      const s = JSON.parse(localStorage.getItem("dw_settings")) || {};
+      const cost = Math.round(item.total * RATE);
+      if (!window.confirm(`Start "${item.name}"?\nContacts: ${item.total}\nCalling time: ${s.from || "10:00"} to ${s.to || "19:00"}\nEstimated cost: Rs ${cost} (1 minute per contact)\nBalance: Rs ${balance}`)) return;
+    }
+    setList(list.map((c) => (c.id === id ? { ...c, status } : c)));
+  };
 
   return (
     <>
-      <h1>Campaigns</h1>
+      <h1>Campaigns</h1>{balance <= 0 && <section className="dw-box"><p>Your balance is zero. <Link to="/app">Recharge</Link> to start a campaign.</p></section>}
       {contacts.length === 0 ? (
         <section className="dw-box"><p>Upload contacts before creating a campaign. <Link to="/app/upload">Upload contacts</Link></p></section>
       ) : (
@@ -47,7 +57,7 @@ export default function Campaigns() {
             <div className="dw-amounts">
               {c.status === "Running"
                 ? <button onClick={() => change(c.id, "Paused")}>Pause</button>
-                : <button onClick={() => change(c.id, "Running")}>{c.status === "Paused" ? "Resume" : "Start"}</button>}
+                : <button disabled={balance <= 0} onClick={() => change(c.id, "Running")}>{c.status === "Paused" ? "Resume" : "Start"}</button>}
               <button onClick={() => change(c.id, "Stopped")}>Stop</button>
             </div>
           )}
